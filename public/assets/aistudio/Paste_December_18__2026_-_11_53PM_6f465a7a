@@ -1,0 +1,1425 @@
+SONIC AI DPI MANAGER
+
+0-TO-HERO COMPLETE ANDROID DEVELOPMENT PROMPT
+
+Build a complete, production-oriented Android application named:
+
+SONIC AI DPI MANAGER
+
+This application must combine:
+
+1. Advanced DPI Manager.
+2. Gaming DPI Switcher.
+3. Shortcut Management System.
+4. Automatic DPI Restoration.
+5. Floating Edge Controller.
+6. DPI Preview Studio.
+7. Automatic Recovery System.
+8. Universal File Reader.
+9. Complete Project Explorer.
+10. Integrated Developer Studio.
+11. File Format Extension Manager.
+12. APK Build and Update Manager.
+
+This is a real Android application, not a UI prototype.
+
+The application must work independently after installation. Google AI Studio must not be required for normal app usage, file reading, editing, theme customization, profile management or supported reader installation.
+
+---
+
+PART 1 — TARGET DEVICE AND DEVELOPMENT
+
+Target device:
+
+- Realme 8 5G (RMX3241).
+- Android 13.
+- Realme UI 4.0.
+- MediaTek Dimensity 700.
+- 4 GB physical RAM.
+- No root access.
+
+Technical requirements:
+
+- Kotlin preferred.
+- Native Android development.
+- Android Studio compatible project.
+- Gradle build system.
+- Shizuku integration.
+- Material-compatible native components.
+- Modular architecture.
+- Local-first storage.
+- No mandatory cloud services.
+- No unnecessary internet access.
+
+Use stable dependencies compatible with the selected Android and Gradle versions.
+
+Inspect the existing project before changing anything.
+
+If an existing project is supplied:
+
+- Preserve applicationId.
+- Preserve signing configuration.
+- Preserve database.
+- Preserve existing functionality.
+- Preserve existing user data.
+- Do not recreate the project unnecessarily.
+
+---
+
+PART 2 — MAIN DASHBOARD
+
+Create a premium AMOLED dashboard.
+
+Display:
+
+- Current DPI/density.
+- Current smallest width.
+- Current resolution.
+- Original density.
+- Active profile.
+- Shizuku connection.
+- Gaming mode status.
+- Last applied configuration.
+
+Primary buttons:
+
+GAMING MODE:
+
+- Apply selected gaming density.
+- Verify execution.
+- Launch selected game.
+- Display actual status.
+
+NORMAL MODE:
+
+- Restore original density.
+- Restore configured resolution if modified.
+- Verify restoration.
+
+Include:
+
+- Current profile.
+- Last-used profile.
+- Emergency Reset.
+- Quick Settings status.
+
+---
+
+PART 3 — DPI MANAGEMENT ENGINE
+
+Implement a reliable DPI management system.
+
+Features:
+
+- Read actual display density.
+- Read actual display resolution.
+- Read smallest width.
+- Save original configuration.
+- Create unlimited profiles.
+- Edit and duplicate profiles.
+- Delete profiles.
+- Assign profiles to games.
+- Import/export profiles.
+- Reset to Android defaults.
+
+Support commands where authorized:
+
+- wm density
+- wm density reset
+- wm size
+- wm size reset
+
+Shizuku must be the primary no-root execution method.
+
+Verify the result of every command.
+
+IMPORTANT:
+Android display density and resolution commands are system-wide. Do not claim that standard ADB shell commands provide true isolated per-app density.
+
+Use automatic switching to approximate per-game profiles.
+
+Do not change resolution unless explicitly requested.
+
+---
+
+PART 4 — GAMING MODE AND AUTOMATION
+
+Implement:
+
+1. User selects a game.
+2. User assigns a DPI profile.
+3. User activates Gaming Mode.
+4. Apply selected density.
+5. Verify successful application.
+6. Launch selected game.
+7. Keep manual restoration available.
+
+Optional game-exit automation:
+
+- Detect selected game termination.
+- Restore normal DPI.
+- Avoid false exit detection.
+- Handle activity transitions.
+- Avoid duplicate commands.
+
+Use legitimate Usage Access APIs where appropriate.
+
+Do not use continuous aggressive polling.
+
+---
+
+PART 5 — SCREEN-OFF RESTORATION
+
+Implement automatic restoration after the screen turns off.
+
+Default configuration:
+
+- Screen-off restoration: ON.
+- Delay: 10 seconds.
+
+Behaviour:
+
+1. Gaming DPI activated.
+2. Screen turns off.
+3. Start countdown.
+4. Restore normal DPI after 10 seconds.
+5. If the screen turns on before the countdown finishes, cancel the countdown if configured.
+
+Allow:
+
+- 5 seconds.
+- 10 seconds.
+- 15 seconds.
+- 30 seconds.
+- Custom delay.
+
+Provide separate controls for:
+
+- Screen-off restoration.
+- Game-exit restoration.
+- Manual restoration.
+
+Explain that screen-off does not necessarily mean the game has closed.
+
+---
+
+PART 6 — SHORTCUT MANAGEMENT
+
+Support multiple shortcut types.
+
+A. Home Screen Shortcuts
+
+- Gaming Mode.
+- Normal Mode.
+- Custom DPI profile.
+- Emergency Reset.
+
+B. Notification Controls
+
+- Gaming ON.
+- Normal DPI.
+- Current density.
+- Quick profile selection.
+
+C. Android Quick Settings Tiles
+
+- Gaming DPI tile.
+- Normal DPI tile.
+- Update tile state.
+- Handle Shizuku disconnection.
+
+D. Floating Edge Controller
+
+Features:
+
+- Draggable floating handle.
+- Expandable mini panel.
+- Gaming button.
+- Normal button.
+- Custom position.
+- Custom size.
+- Transparency.
+- Optional hide during gaming.
+- Dedicated ON/OFF setting.
+
+Performance:
+
+- One lightweight overlay.
+- No continuous animation.
+- No unnecessary blur.
+- No particle effects.
+- No continuous polling.
+- Remove overlay immediately when disabled.
+- Release unnecessary resources.
+
+Default state: OFF.
+
+---
+
+PART 7 — FOUR ADVANCED ADD-ONS
+
+1. Quick Settings Gaming Toggle
+
+Native Quick Settings TileService.
+
+2. Floating Edge Controller
+
+Lightweight floating control with complete enable/disable functionality.
+
+3. Safe DPI Preview
+
+Preview:
+
+- Text size.
+- Icon size.
+- Layout scaling.
+- Current density versus selected density.
+
+Do not apply changes until the user confirms.
+
+4. Automatic Recovery
+
+Implement:
+
+- Original configuration backup.
+- Emergency reset.
+- Shizuku disconnection recovery.
+- Reboot recovery where supported.
+- Last-known-good configuration.
+- Profile backup.
+- Restore previous settings.
+
+Never overwrite original configuration without permission.
+
+---
+
+PART 8 — UNIVERSAL FILE READER
+
+Create a separate main navigation section called:
+
+FILE READER
+
+The user must be able to browse, open, read, preview and manage files directly inside the application.
+
+Do not force users to open another application for supported formats.
+
+A. File Explorer
+
+Implement:
+
+- Internal workspace browsing.
+- Android shared storage access through Storage Access Framework.
+- Folder navigation.
+- File search.
+- Recent files.
+- Favourite files.
+- File history.
+- File sorting.
+- File filtering.
+- File information.
+- File size.
+- File extension.
+- File metadata where available.
+
+Allow users to:
+
+- Open files.
+- Import files.
+- Export files.
+- Rename files.
+- Copy files.
+- Move files.
+- Delete files with confirmation.
+- Create folders.
+- Create files.
+- Share files.
+
+Never access private data belonging to other applications without legitimate authorization.
+
+B. Built-in Reader Formats
+
+Implement readers for the following formats.
+
+Text and Documentation
+
+- TXT
+- MD
+- Markdown
+- RTF
+- LOG
+- CSV
+- TSV
+
+Programming and Source Code
+
+- Kotlin
+- Java
+- XML
+- HTML
+- CSS
+- JavaScript
+- TypeScript
+- JSON
+- YAML
+- YML
+- TOML
+- INI
+- Properties
+- Gradle
+- SQL
+- Python
+- C
+- C++
+- C#
+- PHP
+- Dart
+- Shell scripts
+- Bash
+- PowerShell
+- Diff
+- Gitignore
+
+Web and Configuration
+
+- JSON
+- XML
+- HTML
+- CSS
+- JavaScript
+- API configuration files
+- Manifest files
+- Environment templates
+
+Documents
+
+- PDF
+- DOCX
+- XLSX
+- PPTX
+- ODT
+- ODS
+- ODP
+
+Use appropriate local parsing libraries or Android-supported rendering approaches.
+
+For legacy binary formats such as DOC, XLS and PPT, provide compatible readers where practical.
+
+Images
+
+- PNG
+- JPG
+- JPEG
+- WEBP
+- GIF
+- BMP
+- SVG
+- HEIC where supported
+
+Support:
+
+- Zoom.
+- Rotate.
+- Fit to screen.
+- Image information.
+- Animated GIF preview where supported.
+
+Audio and Video
+
+- MP3
+- WAV
+- AAC
+- FLAC
+- OGG
+- MP4
+- MKV
+- WEBM
+- 3GP
+
+Use Android Media3/ExoPlayer or appropriate platform components.
+
+Support playback and metadata viewing.
+
+Archives
+
+- ZIP
+- TAR
+- GZIP
+- TGZ
+- 7Z where a suitable library is integrated.
+
+Allow:
+
+- Archive browsing.
+- Extract selected files.
+- Extract all.
+- Preview supported archived content.
+- Show archive information.
+
+Do not automatically execute extracted files.
+
+Android Project Files
+
+- APK
+- AAB
+- AAR
+- JAR
+- DEX
+- Manifest XML
+- Gradle files.
+
+Provide safe metadata and inspection capabilities.
+
+Do not execute APKs or DEX files inside the reader.
+
+AAB files should be inspected as bundles rather than installed directly.
+
+C. Universal Reader Interface
+
+Create one consistent reader interface with:
+
+- File name.
+- File format.
+- File information.
+- Search.
+- Zoom where appropriate.
+- Copy.
+- Share.
+- Export.
+- Open with another app.
+- Favourite.
+- Close.
+
+Use format-specific viewers.
+
+Do not force all formats into a plain text viewer.
+
+D. Code Reader and Editor
+
+Implement:
+
+- Syntax highlighting.
+- Line numbers.
+- Search.
+- Find and replace.
+- Code folding where supported.
+- Copy code.
+- Select all.
+- Undo.
+- Redo.
+- Indentation.
+- Auto formatting where supported.
+
+Provide read-only and edit modes.
+
+Never automatically execute code when opening a file.
+
+---
+
+PART 9 — READER EXTENSION MANAGER
+
+This is a major requirement.
+
+The application must allow users to add support for new file formats after the application has been installed.
+
+Create a dedicated section:
+
+READER EXTENSIONS
+
+A. Extension Installation
+
+Allow:
+
+- Import reader extension packages.
+- Browse available local extensions.
+- Install extension.
+- Enable extension.
+- Disable extension.
+- Update extension.
+- Remove extension.
+- View extension details.
+
+An extension manifest should define:
+
+- Extension ID.
+- Name.
+- Version.
+- Supported file extensions.
+- MIME types.
+- Required capabilities.
+- Compatibility.
+- Reader type.
+- Entry-point metadata.
+- Permissions.
+
+B. Extension Architecture
+
+Use a safe reader plugin architecture.
+
+Prefer:
+
+- Data-driven reader definitions.
+- Declarative file-format configuration.
+- Supported built-in rendering engines.
+- Sandboxed or isolated parsing where practical.
+- Strict input size limits.
+- Safe error handling.
+
+Do not execute arbitrary imported JAR, DEX, APK or native libraries inside the main application.
+
+Do not use unrestricted dynamic code loading.
+
+For new native reader engines that require executable code, require a trusted, validated application update or a separately installed compatible reader application.
+
+C. Add Reader Without Rebuilding
+
+When the new reader can use an existing rendering engine:
+
+1. Import its extension package.
+2. Validate its manifest.
+3. Check compatibility.
+4. Install it in app-private storage.
+5. Register its file formats.
+6. Refresh the File Reader.
+7. Open supported files immediately.
+
+No APK rebuild should be needed for supported declarative extensions.
+
+For a format requiring a completely new native parser, explain that an updated APK or separately installed reader is required.
+
+D. Extension Security
+
+- Validate file signatures where applicable.
+- Validate manifests.
+- Reject malformed packages.
+- Limit archive extraction sizes.
+- Prevent path traversal.
+- Prevent unauthorized network access.
+- Do not execute unknown scripts.
+- Keep user confirmation for installation.
+- Provide extension removal and rollback.
+
+---
+
+PART 10 — PROJECT EXPLORER
+
+Create another navigation section:
+
+PROJECT EXPLORER
+
+The user must be able to inspect the actual application development workspace.
+
+Example structure:
+
+SONIC AI DPI MANAGER/
+app/
+src/
+main/
+java/
+activities/
+services/
+dpi/
+gaming/
+shortcuts/
+overlay/
+reader/
+extensions/
+developer/
+res/
+drawable/
+layout/
+mipmap/
+values/
+xml/
+assets/
+themes/
+fonts/
+layouts/
+components/
+build.gradle
+
+gradle/
+build.gradle
+settings.gradle
+gradle.properties
+AndroidManifest.xml
+
+This is an example structure only. Display the actual workspace and actual files.
+
+Features:
+
+- Folder tree.
+- File list.
+- File search.
+- File preview.
+- File editor.
+- Import.
+- Export.
+- Rename.
+- Delete.
+- Create folder.
+- Create file.
+- Modification history.
+
+Allow users to select a source project folder through Android's Storage Access Framework.
+
+Clearly distinguish the editable source workspace from the installed APK's private compiled resources.
+
+Do not falsely show the installed application's private source files as accessible.
+
+---
+
+PART 11 — SONIC DEVELOPER STUDIO
+
+Create a complete in-app development workspace.
+
+A. Source Editor
+
+Support:
+
+- Kotlin.
+- Java.
+- XML.
+- JSON.
+- Gradle.
+- Properties.
+- Markdown.
+- HTML.
+- CSS.
+- JavaScript.
+- YAML.
+- SQL.
+- Python.
+- C/C++.
+
+Features:
+
+- Syntax highlighting.
+- Line numbers.
+- Search.
+- Find and replace.
+- Undo and redo.
+- Auto indentation.
+- File tabs.
+- Save.
+- Import.
+- Export.
+- Version history.
+- Error display.
+
+B. UI Designer
+
+Allow users to customize:
+
+- Dashboard.
+- Buttons.
+- Cards.
+- Typography.
+- Colours.
+- Icons.
+- Backgrounds.
+- Spacing.
+- Corner radius.
+- Animations.
+- Themes.
+
+Include:
+
+- Live preview.
+- Component selection.
+- Layer panel.
+- Drag and resize where supported.
+- Undo and redo.
+- Save.
+- Apply.
+- Restore default.
+
+Use data-driven UI definitions so supported visual changes can be applied without rebuilding.
+
+C. Native Code Changes
+
+When native code is changed:
+
+1. Save the source.
+2. Backup the project.
+3. Validate syntax.
+4. Check dependencies.
+5. Compile.
+6. Display build errors.
+7. Generate APK.
+8. Sign with the authorized existing signing configuration.
+9. Verify application identity.
+10. Provide Install Update.
+
+Do not claim native Kotlin changes can be applied through a simple app restart.
+
+---
+
+PART 12 — APK BUILD AND UPDATE MANAGER
+
+Create a dedicated section:
+
+APP UPDATE STUDIO
+
+Features:
+
+- Build debug APK.
+- Build release APK where configured.
+- Build status.
+- Build logs.
+- Error details.
+- APK information.
+- APK version.
+- Application ID.
+- Signing information.
+- APK backup.
+- Install update.
+- Export APK.
+
+Update Workflow
+
+When the user modifies native files:
+
+1. Create backup.
+2. Validate project.
+3. Build APK.
+4. Sign APK.
+5. Verify signature compatibility.
+6. Verify applicationId.
+7. Compare version information.
+8. Show Install Update.
+9. Request installation through Android Package Installer.
+10. Preserve existing application data.
+11. Launch updated application after installation.
+
+Use an in-place update, not uninstall and reinstall.
+
+Keep applicationId and signing identity compatible.
+
+Never expose signing keys or passwords.
+
+Do not silently install APKs.
+
+If the signing identity is incompatible, stop and explain the issue.
+
+The app must not falsely claim it can build every Android project locally. Check available build tools, memory and storage first.
+
+---
+
+PART 13 — DATA MANAGEMENT
+
+Store data locally.
+
+Use suitable storage for:
+
+- DPI profiles.
+- Original configuration backup.
+- Settings.
+- Reader extensions.
+- Recent files.
+- Favourites.
+- Project metadata.
+- UI themes.
+- Developer workspace.
+- Build history.
+- Update information.
+
+Use Room or an appropriate persistent database.
+
+Provide:
+
+- Export backup.
+- Import backup.
+- Restore backup.
+- Clear cache.
+- Storage usage information.
+
+Never delete user project files when clearing cache.
+
+---
+
+PART 14 — PERMISSIONS AND AUTHORIZATION
+
+Create a dedicated Permission Centre.
+
+Request only permissions required by enabled features.
+
+Potential permissions and authorizations:
+
+1. Shizuku authorization:
+   For authorized shell execution.
+2. Usage Access:
+   For game foreground detection.
+3. SYSTEM_ALERT_WINDOW:
+   For optional floating controller.
+4. POST_NOTIFICATIONS:
+   For notification controls on Android 13+.
+5. Foreground service permissions:
+   Only where genuinely necessary.
+6. RECEIVE_BOOT_COMPLETED:
+   For optional reboot recovery.
+7. Storage Access Framework:
+   For user-selected files and project folders.
+8. Package visibility:
+   Use targeted package queries where possible.
+9. REQUEST_INSTALL_PACKAGES:
+   Only if required for the selected APK installation workflow.
+
+Do not request:
+
+- Root access.
+- Device administrator access.
+- QUERY_ALL_PACKAGES without justification.
+- MANAGE_EXTERNAL_STORAGE without a genuine requirement.
+- Accessibility access merely to monitor applications.
+
+Explain permissions before sending the user to Android Settings.
+
+---
+
+PART 15 — PERFORMANCE AND STABILITY
+
+Optimize for Realme 8 5G and 4 GB RAM.
+
+Requirements:
+
+- Lightweight dashboard.
+- Lazy-load Developer Studio.
+- Lazy-load document viewers.
+- Avoid loading large files fully into memory.
+- Stream large files where possible.
+- Paginate large documents.
+- Limit image decoding sizes.
+- Close unused media players.
+- Release overlay resources.
+- Avoid unnecessary background services.
+- Avoid excessive animations.
+- Avoid unnecessary wake locks.
+- Avoid continuous polling.
+- Avoid memory leaks.
+
+The File Reader must not crash when opening malformed or very large files.
+
+Implement graceful error messages.
+
+The Floating Edge Controller must be optional and disabled by default.
+
+---
+
+PART 16 — UI DESIGN
+
+Create a premium AMOLED black interface.
+
+Style:
+
+- Classic Android-inspired design.
+- Subtle Liquid Glass.
+- Low blur.
+- Premium typography.
+- Clean icons.
+- Minimal animations.
+- Consistent spacing.
+- Fast navigation.
+- No excessive visual effects.
+
+Main navigation:
+
+1. Home
+2. DPI Manager
+3. Shortcuts
+4. Gaming Automation
+5. File Reader
+6. Project Explorer
+7. Developer Studio
+8. Reader Extensions
+9. Update Studio
+10. Settings
+
+Each module must have separate settings.
+
+---
+
+PART 17 — COMPLETE TESTING
+
+Before final delivery:
+
+Test:
+
+DPI:
+
+- Read density.
+- Change density.
+- Restore density.
+- Emergency reset.
+- Original backup.
+
+Gaming:
+
+- Game launch.
+- Game exit.
+- Screen-off countdown.
+- Screen-on cancellation.
+- Manual restoration.
+
+Shortcuts:
+
+- Home screen.
+- Notification.
+- Quick Settings.
+- Floating controller.
+
+File Reader:
+
+- Every built-in format.
+- Invalid file.
+- Large file.
+- Unsupported format.
+- Corrupted archive.
+- Permission denied.
+- Extension installation.
+
+Developer Studio:
+
+- Browse actual files.
+- Edit and save.
+- Backup and rollback.
+- UI preview.
+- UI customization.
+- Native source compilation.
+
+APK Update:
+
+- Build.
+- Sign.
+- Verify.
+- In-place update.
+- Data preservation.
+
+Performance:
+
+- RAM usage.
+- CPU usage.
+- Battery impact.
+- Gaming performance.
+- Background restrictions.
+
+Do not claim a feature works unless it has been implemented and tested.
+
+PART 18 — SONIC OFFLINE AI FILE INTELLIGENCE
+
+Universal File Understanding, Analysis, Modification and Human-Readable Conversion
+
+Build an integrated offline AI assistant inside SONIC AI DPI MANAGER.
+
+The objective is to allow users to import almost any file, inspect its structure, understand its contents, request changes using natural language and receive a readable explanation of the result.
+
+The feature must work offline after downloading and installing the required local AI model.
+
+A. Universal File Understanding
+
+Allow users to import:
+
+- Text files.
+
+- Source code.
+
+- Configuration files.
+
+- JSON/XML/YAML.
+
+- Documents.
+
+- Archives.
+
+- Database files.
+
+- Binary files.
+
+- Android project files.
+
+- APK, DEX, JAR, AAR.
+
+- ELF shared libraries (.so).
+
+- Unknown extensions.
+
+Automatically identify:
+
+- Actual file format.
+
+- MIME type.
+
+- File signature.
+
+- Encoding.
+
+- File structure.
+
+- Data types.
+
+- Readable strings.
+
+- Binary sections.
+
+- Metadata.
+
+- Dependencies where identifiable.
+
+Do not trust file extensions alone.
+
+B. AI Readable Conversion
+
+Provide a feature called:
+
+CONVERT TO HUMAN-READABLE
+
+The AI should:
+
+1. Inspect the original file.
+
+2. Identify its format.
+
+3. Parse the file using an appropriate parser.
+
+4. Extract readable content.
+
+5. Explain technical structures in simple language.
+
+6. Identify important values and settings.
+
+7. Display a structured interpretation.
+
+8. Identify unknown or undecodable sections honestly.
+
+For binary files, provide:
+
+- Hexadecimal viewer.
+
+- ASCII/string extraction.
+
+- Binary section information.
+
+- ELF inspection for .so files.
+
+- Symbol information where available.
+
+- Offset information.
+
+- Data type identification where possible.
+
+Never claim that an arbitrary binary file has been fully decoded.
+
+C. Natural Language File Modification
+
+Allow users to request modifications in ordinary language.
+
+Example:
+
+User imports a file and asks:
+
+"Change the value 100 to 200."
+
+AI workflow:
+
+1. Analyze the file.
+
+2. Find candidate occurrences of 100.
+
+3. Identify their locations.
+
+4. Determine whether each occurrence is an integer, string, float or other representation.
+
+5. Understand surrounding context.
+
+6. Ask which occurrence to modify if ambiguous.
+
+7. Show the original and proposed values.
+
+8. Explain possible consequences.
+
+9. Request confirmation.
+
+10. Apply only the validated modification.
+
+11. Verify the modified file.
+
+Provide:
+
+- Replace one occurrence.
+
+- Replace selected occurrences.
+
+- Replace all matching occurrences only after confirmation.
+
+- Change configuration values.
+
+- Rename supported identifiers.
+
+- Edit supported source code.
+
+- Modify supported JSON/XML/YAML structures.
+
+D. Binary Modification Engine
+
+For .so, ELF, DEX and other binary formats:
+
+Implement safe analysis before editing.
+
+Support where technically possible:
+
+- ELF headers.
+
+- ELF sections.
+
+- ELF segments.
+
+- Dynamic symbols.
+
+- String tables.
+
+- Relocation information.
+
+- Read-only data inspection.
+
+- Hexadecimal comparison.
+
+- Validated fixed-offset patches.
+
+- Format-aware binary modification where a suitable parser exists.
+
+Do not blindly replace byte sequences.
+
+Do not modify executable instructions or binary offsets based only on AI guesses.
+
+If a modification requires rebuilding or recompiling the original source, explain this requirement.
+
+Never guarantee that a binary patch will preserve application functionality.
+
+E. Offline AI Engine
+
+Implement an optional local AI engine.
+
+Requirements:
+
+- Run without internet.
+
+- Support locally installed quantized models.
+
+- Download models only with explicit user permission.
+
+- Allow model selection.
+
+- Display model size.
+
+- Display required RAM and storage.
+
+- Allow model removal.
+
+- Allow switching between models.
+
+- Avoid loading the model continuously.
+
+- Release model memory when AI mode is closed.
+
+Use a suitable local inference runtime, such as llama.cpp or another compatible Android inference engine.
+
+Target the 4 GB RAM device.
+
+Use smaller quantized models and limit context size.
+
+If the model cannot run reliably on the device, provide deterministic offline parsers and explain the limitation.
+
+Do not claim all AI capabilities are available without a compatible local model.
+
+F. AI File Explanation
+
+After analyzing a file, generate:
+
+1. File overview.
+
+2. Purpose of the file.
+
+3. Important contents.
+
+4. Identified variables.
+
+5. Identified settings.
+
+6. Important numerical values.
+
+7. Unknown structures.
+
+8. Possible modification points.
+
+9. Potential risks.
+
+10. Readable summary.
+
+Provide two views:
+
+- Beginner-friendly explanation.
+
+- Technical explanation.
+
+G. Before-and-After Comparison
+
+Every modification must have a comparison screen.
+
+Display:
+
+- Original file.
+
+- Modified file.
+
+- Changed values.
+
+- Changed offsets where applicable.
+
+- Added content.
+
+- Removed content.
+
+- Modification summary.
+
+Highlight only actual changes.
+
+Provide:
+
+- Accept changes.
+
+- Reject changes.
+
+- Undo.
+
+- Restore original.
+
+- Save as a new file.
+
+Never overwrite the original file by default.
+
+H. Output Formats
+
+Allow export as:
+
+- TXT.
+
+- Markdown.
+
+- JSON.
+
+- CSV where suitable.
+
+- HTML report.
+
+- Hexadecimal dump.
+
+- Original modified file format.
+
+When the original format cannot be faithfully reconstructed, clearly label the result as an interpretation or report, not an equivalent replacement.
+
+I. AI Safety
+
+- Never execute imported files.
+
+- Never execute unknown scripts.
+
+- Never automatically install imported APKs.
+
+- Never modify files without confirmation.
+
+- Preserve original files.
+
+- Create backups.
+
+- Validate file structure before modification.
+
+- Handle malformed files.
+
+- Limit memory usage.
+
+- Prevent archive extraction attacks.
+
+- Protect private user files.
+
+- Never fabricate decoded values.
+
+J. User Interface
+
+Create a dedicated section:
+
+SONIC AI FILE INTELLIGENCE
+
+Main features:
+
+- Import File.
+
+- Analyze File.
+
+- Convert to Readable.
+
+- Ask Offline AI.
+
+- Find Values.
+
+- Modify Values.
+
+- Compare Changes.
+
+- Export Result.
+
+- Restore Original.
+
+Provide a conversation-style interface where users can ask:
+
+"What does this file do?"
+
+"Explain this code."
+
+"Find all values equal to 100."
+
+"Change this setting from 100 to 200."
+
+"Show me the modified file in readable format."
+
+"Explain which parts of this binary cannot be decoded."
+
+The AI must respond based on actual parsed file contents, not assumptions.
+
+FINAL REQUIREMENT:
+
+SONIC AI FILE INTELLIGENCE must combine offline AI reasoning, deterministic file parsing, binary inspection, safe modification and readable output.
+
+It must be honest about unsupported formats and must never fabricate a successful modification.
+
+---
+
+FINAL DELIVERY REQUIREMENTS
+
+Deliver:
+
+1. Complete Android source project.
+2. Working debug APK.
+3. Complete project folder structure.
+4. Integrated File Reader.
+5. Reader Extension Manager.
+6. Project Explorer.
+7. Developer Studio.
+8. APK Update Studio.
+9. DPI and gaming modules.
+10. Permission documentation.
+11. Build instructions.
+12. Known limitations.
+13. Test results.
+
+The finished application must work independently after installation.
+
+No mandatory Google AI Studio dependency.
+
+No root requirement.
+
+No fake functionality.
+
+No unnecessary background activity.
+
+FINAL GOAL:
+
+Create SONIC AI DPI MANAGER as a lightweight, expandable Android utility with its own file-reading environment, source-code workspace, UI customization system, reader extension architecture and native APK update workflow.

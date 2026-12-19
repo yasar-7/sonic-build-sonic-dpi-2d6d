@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Sonic DPI</string>
+    <string name="app_full_title">SONIC AI DPI MANAGER</string>
+    <string name="qs_gaming_label">Gaming DPI</string>
+    <string name="qs_normal_label">Normal DPI</string>
+    <string name="notif_channel_dpi_name">DPI Controls</string>
+    <string name="notif_channel_dpi_desc">Quick actions to switch Gaming DPI, Normal DPI, and Emergency Reset</string>
+    <string name="notif_channel_overlay_name">Floating Edge Controller</string>
+    <string name="notif_channel_overlay_desc">Active only while the optional Floating Edge Controller is enabled</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="amoled_black">#FF000000</color>
+    <color name="obsidian_bg">#FF05080F</color>
+    <color name="sonic_cyan">#FF00E5FF</color>
+    <color name="sonic_emerald">#FF00E676</color>
+    <color name="sonic_amber">#FFFFB300</color>
+    <color name="sonic_crimson">#FFFF3D57</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

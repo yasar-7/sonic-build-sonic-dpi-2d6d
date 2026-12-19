@@ -1,0 +1,6 @@
+{
+  "name": "Sonic DPI",
+  "description": "AMOLED DPI manager, gaming switcher, floating controller, universal file reader, reader extension manager, developer studio, APK update verifier, and offline file intelligence utility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
